@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>myFolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="resources.css">
+
+    <style>
+      .responsive-flex {
+        /* mobile first */
+      }
+
+      @media (min-width: 750px) {
+        .responsive-flex {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          gap: 3em;
+          border-bottom: 1px solid white;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="responsive-flex">
+        <!-- logo -->
+        <div class="logo">
+          <a href="index.html">EPHRAIM <br />MGBEBU C.</a>
+        </div>
+
+        <!-- dropdn -->
+        <div class="lang-dropdn">
+          <h3>
+            <span class="hoverme"><a href="#">Language</a></span>
+            <span>
+              <i class="fa-solid fa-chevron-down"></i>
+              <i class="fa-solid fa-chevron-right"></i>
+            </span>
+          </h3>
+          <div class="dropdn">
+            <p><a href="#">English</a></p>
+            <p><a href="#">Français</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- navbar -->
+      <nav>
+    <ul>
+        <li><a href="writing.html">Writing</a></li>
+        <li><a href="speaking.html">Speaking</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+      </nav>
+    </header>
+
+<main>
+  <h1>Accessibility resources</h1>
+
+  <h2>Latest work</h2>
+
+  <section class="featured">
+    <div>
+      <div class="badge"></div>
+      <h3>Challenging systemic norms in design</h3>
+      <p>
+        A conceptual map showing how ableism appears in design and society,
+        and the tools for change. It reflects my understanding of the topic
+        and the angles I chose to explore.
+      </p>
+      <a href="#">See the map in FigJam ↗</a>
+    </div>
+
+    <img src="https://cdn.prod.website-files.com/60351be25d61ccd82f3b69de/6950360e8e60c2b2853ff52b_sonia-prevost.jpeg" alt="">
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <div class="badge"></div>
+      <h3>Accessibility: play your cards right</h3>
+    </div>
+
+    <div class="card">
+      <div class="badge"></div>
+      <h3>The accessible design newsletter</h3>
+    </div>
+  </section>
+
+  <h2>Recommended resources</h2>
+
+  <section class="resource-grid">
+    <div class="resource-box">
+      <h3>Anti ableism</h3>
+      <ul>
+        <li>Giving a damn about accessibility</li>
+        <li>Say the word: Disabled</li>
+        <li>Nothing about us without us</li>
+        <li>Crutches and Spice</li>
+        <li>I’m not your inspiration</li>
+        <li>Defiant lives</li>
+      </ul>
+    </div>
+
+    <div class="resource-box">
+      <h3>Blogs and newsletters</h3>
+      <ul>
+        <li>Pixels of the Week</li>
+        <li>The A11y project</li>
+        <li>Accessible social media guidelines</li>
+        <li>Ethical design guide</li>
+        <li>Inclusive language</li>
+        <li>Devon Persing blog</li>
+      </ul>
+    </div>
+    <div class="resource-box">
+      <h3>Blogs and newsletters</h3>
+      <ul>
+        <li>Pixels of the Week</li>
+        <li>The A11y project</li>
+        <li>Accessible social media guidelines</li>
+        <li>Ethical design guide</li>
+        <li>Inclusive language</li>
+        <li>Devon Persing blog</li>
+      </ul>
+    </div>
+    <div class="resource-box">
+      <h3>Blogs and newsletters</h3>
+      <ul>
+        <li>Pixels of the Week</li>
+        <li>The A11y project</li>
+        <li>Accessible social media guidelines</li>
+        <li>Ethical design guide</li>
+        <li>Inclusive language</li>
+        <li>Devon Persing blog</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+
+
+
+    <footer>
+      <div class="list-container">
+        <div class="first-list">
+          <h1>EPHRAIM MGBEBU</h1>
+          <p>Web Design</p>
+        </div>
+
+        <div class="second-list">
+          <ul>
+            <li><a href="writing.html">Writing</a></li>
+            <li><a href="speaking.html">Speaking</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">About</a></li>
+            <li id="line"><a href="#">Privacy</a></li>
+          </ul>
+
+          <ul>
+            <li><a href="#">Newsletter</a></li>
+            <li><a href="#">Medium</a></li>
+            <li><a href="#">Email</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <div class="lastOF-footer">
+      <h3 style="color: #fff;">Accessibility</h3>
+      <p style="color: #fff;" >I do my best to make this website accessible to everyone.</p>
+      <p style="color: #fff;" >
+        Any issues? please <a href="mailto:mgbebuephraim@gmail.com">email Me</a>
+      </p>
+    </div>
+  </body>
+</html>

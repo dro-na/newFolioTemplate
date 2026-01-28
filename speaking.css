@@ -1,0 +1,273 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff7f3;
+  font-family:
+    "TT Commons Pro",
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-top: 3em;
+  padding-left: 1em;
+  padding-right: 1em;
+}
+
+h1 {
+  font-size: clamp(2.5em, 6vw, 3.5em);
+  font-weight: 700;
+  color: #332e2e;
+  margin-bottom: 1.5em;
+}
+
+.intro-text {
+  font-size: clamp(1.1em, 2vw, 1.3em);
+  font-weight: 300;
+  color: #332e2e;
+  line-height: 1.7;
+  margin-bottom: 2em;
+  max-width: 900px;
+}
+
+.email-btn {
+  display: inline-block;
+  background-color: #332e2e;
+  color: #fff7f3;
+  text-decoration: none;
+  padding: 0.8em 2em;
+  border-radius: 30px;
+  font-weight: 500;
+  font-size: 1em;
+  margin-bottom: 4em;
+  transition: background-color 0.3s ease;
+}
+
+.email-btn:hover {
+  background-color: #4a4545;
+}
+
+h2 {
+  font-size: clamp(1.5em, 3vw, 2em);
+  font-weight: 700;
+  color: #332e2e;
+  margin-bottom: 2em;
+  margin-top: 3em;
+}
+
+.video-container {
+  margin-bottom: 4em;
+  max-width: 800px;
+}
+
+.video-placeholder {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+  color: #666;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5em;
+  margin-bottom: 4em;
+}
+
+.talks-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5em;
+  margin-bottom: 3em;
+}
+
+.event-card,
+.talk-card {
+  background-color: #fff7f3;
+  border: 1px solid #332e2e;
+  border-radius: 15px;
+  padding: 2em;
+  transition: transform 0.2s ease;
+  position: relative;
+}
+
+.event-card:hover,
+.talk-card:hover {
+  transform: translateY(-3px);
+}
+
+.green-bar {
+  height: 6px;
+  background-color: #d9ffb6;
+  border: 1px solid #332e2e;
+  width: 50px;
+  border-radius: 5px;
+  margin-bottom: 1.5em;
+  transition:
+    width 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.event-card:hover .green-bar,
+.talk-card:hover .green-bar {
+  width: 80px;
+  background-color: pink;
+}
+
+.event-title,
+.talk-title {
+  font-size: clamp(1.2em, 2.5vw, 1.5em);
+  font-weight: 500;
+  color: #332e2e;
+  margin-bottom: 0.5em;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.arrow {
+  font-size: 1.2em;
+}
+
+.event-location {
+  font-size: 1em;
+  font-weight: 300;
+  color: #332e2e;
+}
+
+.talk-card a {
+  text-decoration: none;
+  color: #332e2e;
+}
+
+footer {
+  margin: 0 -1em;
+  padding-left: 1em;
+  padding-right: 1em;
+}
+
+footer p {
+  margin: 0;
+}
+
+.lastOF-footer1 {
+  background-color: #332e2e;
+  color: #fff7f3;
+  padding-left: 1em;
+  padding-right: 1em;
+  line-height: 1.6em;
+  margin: 0 -1em;
+}
+
+.lastOF-footer1 h3 {
+  font-weight: 500;
+  font-size: 1.5em;
+  text-transform: capitalize;
+  margin-bottom: 0.5em;
+}
+
+.lastOF-footer1 p {
+  font-weight: 300;
+  font-size: 1.1em;
+  margin-bottom: 0.5em;
+}
+
+.lastOF-footer1 p a {
+  color: #fff7f3;
+}
+
+.lastOF-footer1 p a:hover {
+  text-decoration: none;
+}
+
+@media (min-width: 600px) {
+  .events-grid,
+  .talks-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 750px) {
+  .container {
+    padding: 4em 3em;
+  }
+
+  footer {
+    margin: 0 -2em;
+  }
+
+  .lastOF-footer1 {
+    margin: 0 -2em;
+  }
+  footer {
+    padding: 0 4em;
+  }
+
+  .lastOF-footer1 {
+    padding: 3em 4em;
+  }
+}
+
+@media (min-width: 900px) {
+  .events-grid,
+  .talks-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  footer {
+    padding: 0 5em;
+  }
+
+  .lastOF-footer1 {
+    padding: 3em 5em;
+  }
+}
+
+@media (min-width: 1200px) {
+  .events-grid,
+  .talks-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  footer {
+    padding: 0 7em;
+  }
+
+  .lastOF-footer1 {
+    padding: 3em 7em;
+  }
+}
+
+@media (min-width: 1500px) {
+  container {
+    padding: 0 9em;
+  }
+
+  .container {
+    padding-top: 6em;
+  }
+
+  .events-grid,
+  .talks-grid {
+    gap: 2em;
+  }
+  footer {
+    padding: 0 9em;
+  }
+
+  .lastOF-footer1 {
+    padding: 3em 9em;
+  }
+}

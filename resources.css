@@ -1,0 +1,162 @@
+:root {
+      --bg: #fff7f3;
+      --text: #332e2e;
+      --border: #332e2e;
+      --cardbg: #fff7f3;
+      --accent: #c8f2a7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, sans-serif;
+      color: var(--text);
+    }
+
+    body {
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 60px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 24px;
+    }
+
+    /* Featured section */
+
+    .featured {
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .badge {
+      width: 60px;
+      height: 6px;
+      background: var(--accent);
+      border-radius: 10px;
+      margin-bottom: 20px;
+      border: 1px solid black;
+    }
+
+    .featured:hover .badge,
+     .card:hover .badge{
+        background-color: pink;
+        width: 100px;
+        transition: 0.3s;
+    }
+
+    .featured h3 {
+      font-size: 1.6rem;
+      margin-bottom: 16px;
+    }
+
+    .featured p {
+      margin-bottom: 24px;
+      max-width: 520px;
+    }
+
+    .featured a {
+      display: inline-flex;
+      align-items: center;
+      padding: 14px 24px;
+      background: var(--text);
+      color: var(--bg);
+      text-decoration: none;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+
+    .featured img {
+      max-width: 100%;
+      height: auto;
+      justify-self: center;
+    }
+
+    /* Cards grid */
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      margin-bottom: 80px;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px;
+      background: var(--cardbg);
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+    }
+
+    /* Resource sections */
+
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .resource-box {
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px;
+    }
+
+    .resource-box h3 {
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+    }
+
+    .resource-box ul {
+      padding-left: 18px;
+    }
+
+    .resource-box li {
+      margin-bottom: 10px;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 900px) {
+      .featured {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+
+      .grid,
+      .resource-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 2.4rem;
+      }
+    }
+
+
+    .lastOF-footer{
+        color: white !important;
+    }

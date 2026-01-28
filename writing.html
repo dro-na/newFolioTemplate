@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>myFolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="writing.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      .responsive-flex {
+        /* mobile first */
+      }
+
+      @media (min-width: 750px) {
+        .responsive-flex {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          gap: 3em;
+          border-bottom: 1px solid white;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="responsive-flex">
+        <!-- logo -->
+        <div class="logo">
+          <a href="index.html">EPHRAIM <br />MGBEBU C.</a>
+        </div>
+
+        <!-- dropdn -->
+        <div class="lang-dropdn">
+          <h3>
+            <span class="hoverme"><a href="#">Language</a></span>
+            <span>
+              <i class="fa-solid fa-chevron-down"></i>
+              <i class="fa-solid fa-chevron-right"></i>
+            </span>
+          </h3>
+          <div class="dropdn">
+            <p><a href="#">English</a></p>
+            <p><a href="#">Français</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- navbar -->
+      <nav>
+    <ul>
+        <li><a href="writing.html">Writing</a></li>
+        <li><a href="speaking.html">Speaking</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+      </nav>
+    </header>
+    <!-- header ends here  -->
+ <main id="main">
+        <h1>Writing</h1>
+
+        <h2>Latest article</h2>
+        <div class="featured-article">
+            <div class="featured-content">
+                <h3>ADHD and digital accessibility with Sonia Prevost</h3>
+                <p>The interview of a digital accessibility consultant living with ADHD and all her design advice to reduce cognitive load.</p>
+                <a href="/writing/adhd-digital-accessibility-sonia-prevost">Read the interview</a>
+            </div>
+            <img src="https://cdn.prod.website-files.com/60351be25d61ccd82f3b69de/6950360e8e60c2b2853ff52b_sonia-prevost.jpeg" alt="" class="featured-image">
+        </div>
+
+        <h2>All interviews</h2>
+        <div class="articles-grid">
+            <a href="/writing/design-accessibility-ludovic-evelin" class="article-card">
+                <h3>Design and accessibility</h3>
+                <p>with Ludovic Evelin</p>
+            </a>
+            <a href="/writing/autism-tech-veronique-sermage" class="article-card">
+                <h3>Autism in tech</h3>
+                <p>with Veronique Sermage</p>
+            </a>
+            <a href="/writing/inclusive-user-research" class="article-card">
+                <h3>Inclusive user research</h3>
+                <p>with Gwenaelle Brochoire</p>
+            </a>
+            <a href="/writing/unlearning-ableism" class="article-card">
+                <h3>Unlearning ableism</h3>
+                <p>with Charlotte Puiseux</p>
+            </a>
+            <a href="/writing/mental-illness-ux-havlicek" class="article-card">
+                <h3>Mental illness and UX</h3>
+                <p>with Diane Havlicek</p>
+            </a>
+            <a href="/writing/sustainability-accessibility-responsible-future" class="article-card">
+                <h3>Sustainability and accessibility</h3>
+                <p>with Laila Tamani</p>
+            </a>
+            <a href="/writing/being-blind-on-the-internet" class="article-card">
+                <h3>Being blind on the internet</h3>
+                <p>with Sylvie Duchateau</p>
+            </a>
+            <a href="/writing/disability-isnt-extraordinary" class="article-card">
+                <h3>Disability isn't extraordinary</h3>
+                <p>with Audrey Melotti</p>
+            </a>
+            <a href="/writing/designing-for-deaf-users" class="article-card">
+                <h3>Designing for Deaf users</h3>
+                <p>with Emmanuelle Aboaf</p>
+            </a>
+        </div>
+
+        <h2>Personal reflections</h2>
+        <div class="articles-grid">
+            <a href="/writing/ableist-design-challenging-systemic-norms" class="article-card">
+                <h3>Ableist design: challenging systemic norms</h3>
+            </a>
+            <a href="/writing/defending-accessibility" class="article-card">
+                <h3>Defending digital accessibility</h3>
+            </a>
+        </div>
+
+        <h2>Best practices</h2>
+        <div class="articles-grid">
+            <a href="/writing/easy-checks-for-accessibility-compliance" class="article-card">
+                <h3>Easy checks for accessibility</h3>
+            </a>
+            <a href="/writing/writing-effective-alt-text" class="article-card">
+                <h3>Writing effective alt-text</h3>
+            </a>
+            <a href="/writing/design-for-dyslexic-people" class="article-card">
+                <h3>Design for dyslexia</h3>
+            </a>
+            <a href="/writing/accessible-link-labels" class="article-card">
+                <h3>Accessible link labels</h3>
+            </a>
+            <a href="/writing/ableism" class="article-card">
+                <h3>Ableism</h3>
+            </a>
+            <a href="/writing/social-media" class="article-card">
+                <h3>Social media</h3>
+            </a>
+            <a href="/writing/disability-models" class="article-card">
+                <h3>The models of disability</h3>
+            </a>
+            <a href="/writing/seo" class="article-card">
+                <h3>SEO and accessibility</h3>
+            </a>
+            <a href="/writing/cybersickness" class="article-card">
+                <h3>Cybersickness</h3>
+            </a>
+            <a href="/writing/neuroinclusive-design" class="article-card">
+                <h3>Neuroinclusive design</h3>
+            </a>
+            <a href="/writing/plain-language" class="article-card">
+                <h3>Plain language</h3>
+            </a>
+        </div>
+    </main>
+
+
+<!-- footer starts here  -->
+    <footer>
+        <div class="list-container">
+<div class="first-list">
+   <h1>EPHRAIM MGBEBU</h1>
+   <p>Web Design</p>
+</div>
+
+<div class="second-list">
+    <ul>
+        <li><a href="#">Writing</a></li>
+        <li><a href="#">Speaking</a></li>
+        <li><a href="#">Resources</a></li>
+        <li><a href="#">About</a></li>
+        <li id="line"><a href="#">Privacy</a></li>
+    </ul>
+
+    <ul>
+        <li><a href="#">Newsletter</a></li>
+        <li><a href="#">Medium</a></li>
+        <li><a href="#">Email</a></li>
+    </ul>
+</div>
+        </div>
+    </footer>
+    <div class="lastOF-footer">
+        <h3>Accessibility</h3>
+        <p>I do my best to make this website accessible to everyone.</p>
+        <p>Any issues? please <a href="mailto:mgbebuephraim@gmail.com">email Me</a> </p>
+    </div>
+  </body>
+</html>

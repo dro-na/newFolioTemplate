@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>myFolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="speaking.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      .responsive-flex {
+        /* mobile first */
+      }
+
+      @media (min-width: 750px) {
+        .responsive-flex {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          gap: 3em;
+          border-bottom: 1px solid white;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header>
+      <div class="responsive-flex">
+        <!-- logo -->
+        <div class="logo">
+          <a href="index.html">EPHRAIM <br />MGBEBU C.</a>
+        </div>
+
+        <!-- dropdn -->
+        <div class="lang-dropdn">
+          <h3>
+            <span class="hoverme"><a href="#">Language</a></span>
+            <span>
+              <i class="fa-solid fa-chevron-down"></i>
+              <i class="fa-solid fa-chevron-right"></i>
+            </span>
+          </h3>
+          <div class="dropdn">
+            <p><a href="#">English</a></p>
+            <p><a href="#">Français</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- navbar -->
+      <nav>
+    <ul>
+        <li><a href="writing.html">Writing</a></li>
+        <li><a href="speaking.html">Speaking</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+      </nav>
+    </header>
+
+ <div class="container">
+        <h1>Speaking</h1>
+        
+        <p class="intro-text">
+            I mix a bit of comedy into my talks to share stories about design, inclusion and accessibility — and light that collective fire for change! For speaking or workshop enquiries, please get in touch.
+        </p>
+
+        <a href="mailto:hello@example.com" class="email-btn">Email me</a>
+
+        <h2>Latest talk</h2>
+        <div class="video-container">
+            <div class="video-placeholder">
+                [Video Player Placeholder]
+            </div>
+        </div>
+
+        <h2>Past events</h2>
+        <div class="events-grid">
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">INSEE <span class="arrow">↗</span></div>
+                <div class="event-location">Remote, December 2025</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">MAIF <span class="arrow">↗</span></div>
+                <div class="event-location">Niort, November 2025</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">France Télévisions <span class="arrow">↗</span></div>
+                <div class="event-location">Remote, November 2025</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">Paris Web <span class="arrow">↗</span></div>
+                <div class="event-location">Paris, September 2025</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">Leboncoin tech <span class="arrow">↗</span></div>
+                <div class="event-location">Paris, June 2025</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">Flupa Tours <span class="arrow">↗</span></div>
+                <div class="event-location">Tours, June 2025</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">Flupa UX Days <span class="arrow">↗</span></div>
+                <div class="event-location">Paris, May 2025</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">Designers Éthiques <span class="arrow">↗</span></div>
+                <div class="event-location">Rennes, January 2025</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">Flupa Niort <span class="arrow">↗</span></div>
+                <div class="event-location">Niort, October 2024</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">Paris Web <span class="arrow">↗</span></div>
+                <div class="event-location">Paris, September 2024</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">ENI Nantes <span class="arrow">↗</span></div>
+                <div class="event-location">Remote, June 2024</div>
+            </div>
+
+            <div class="event-card">
+                <div class="green-bar"></div>
+                <div class="event-title">UX Ghent <span class="arrow">↗</span></div>
+                <div class="event-location">Remote, March 2024</div>
+            </div>
+        </div>
+
+        <h2>Talks and workshops</h2>
+        <div class="talks-grid">
+            <div class="talk-card">
+                <a href="#">
+                    <div class="green-bar"></div>
+                    <div class="talk-title">Ableist design: challenging systemic norms <span class="arrow">↗</span></div>
+                </a>
+            </div>
+
+            <div class="talk-card">
+                <a href="#">
+                    <div class="green-bar"></div>
+                    <div class="talk-title">Accessibility: play your cards right</div>
+                </a>
+            </div>
+
+            <div class="talk-card">
+                <a href="#">
+                    <div class="green-bar"></div>
+                    <div class="talk-title">Pushing for accessibility as UX designer <span class="arrow">↗</span></div>
+                </a>
+            </div>
+
+            <div class="talk-card">
+                <a href="#">
+                    <div class="green-bar"></div>
+                    <div class="talk-title">Accessibility & inclusion: beyond compliance <span class="arrow">↗</span></div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="list-container">
+<div class="first-list">
+   <h1>EPHRAIM MGBEBU</h1>
+   <p>Web Design</p>
+</div>
+
+<div class="second-list">
+    <ul>
+        <li><a href="#">Writing</a></li>
+        <li><a href="#">Speaking</a></li>
+        <li><a href="#">Resources</a></li>
+        <li><a href="#">About</a></li>
+        <li id="line"><a href="#">Privacy</a></li>
+    </ul>
+
+    <ul>
+        <li><a href="#">Newsletter</a></li>
+        <li><a href="#">Medium</a></li>
+        <li><a href="#">Email</a></li>
+    </ul>
+</div>
+        </div>
+    </footer>
+    <div class="lastOF-footer1">
+        <h3>Accessibility</h3>
+        <p>I do my best to make this website accessible to everyone.</p>
+        <p>Any issues? please <a href="mailto:mgbebuephraim@gmail.com">email Me</a> </p>
+    </div>
+  </body>
+</html>
